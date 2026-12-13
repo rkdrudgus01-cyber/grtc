@@ -33,10 +33,15 @@ addEventListener("message", eventListener);
 if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"59aa584fdf100e6c78c785d8a5b565d1de4b48ab","builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"},{}]};
+_flutter.buildConfig = {"engineRevision":"59aa584fdf100e6c78c785d8a5b565d1de4b48ab","builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}]};
+
 
 _flutter.loader.load({
   serviceWorkerSettings: {
-    serviceWorkerVersion: "2823061791" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
+    serviceWorkerVersion: "2775734301" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
+  },
+  config: {
+    canvasKitBaseUrl: "canvaskit/",
+    fontFallbackBaseUrl: "assets/assets/fonts/NotoSansKR-Variable.ttf?"
   }
 });
